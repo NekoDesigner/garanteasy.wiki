@@ -1,4 +1,4 @@
-# Garanteasy Mobile App Project 📱
+# GarantEasy Mobile App Project 📱
 
 ## What is GarantEasy ? 🤔
 
@@ -43,6 +43,7 @@ For generate build from localhost :
 ## Todo
 
 - [ ] Configure Expo for auto deploying from `deploy` branch
+- [x] Configure Expo for auto deploying profile `test` from `staging` branch
 - [ ] Create discord WebHook on merge on `deploy` branch
-- [ ] Forbidden direct push to `main` branch (only by mergin pull request)
+- [x] Forbidden direct push to `main` branch (only by mergin pull request)
 - [x] Run linter fix automatically before committing
