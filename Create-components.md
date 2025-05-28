@@ -10,7 +10,7 @@ Follow these steps to create and document a new component in this project:
 
 - Implement the component logic in a dedicated file (e.g., `MyComponent.tsx`).
 
-## 2.1. Example: Creating a `Card` Component (React Native Expo)
+### 2.1. Example: Creating a `Card` Component (React Native Expo)
 
 Suppose you want to add a `Card` component for a React Native Expo project. Your folder structure might look like:
 
