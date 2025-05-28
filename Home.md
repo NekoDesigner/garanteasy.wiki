@@ -17,6 +17,14 @@ GarantEasy is a mobile application designed to help users store and manage the w
 - Use a [sqlite db](https://docs.expo.dev/versions/latest/sdk/sqlite/)
 - Use [Husky](https://typicode.github.io/husky/get-started.html) for better commit
 
+## How to commit
+
+Create a correct formatted commit, install [commitizen](https://www.npmjs.com/package/commitizen) and run :
+
+```shell
+git add . && git cz
+```
+
 ## How to deploy ? 🚀
 
 For deploying app, merge main inside `deploy` branch.
@@ -24,5 +32,6 @@ For deploying app, merge main inside `deploy` branch.
 ## Todo
 
 - [ ] Configure Expo for auto deploying from `deploy` branch
+- [ ] Create discord WebHook on merge on `deploy` branch
 - [ ] Forbidden direct push to `main` branch (only by mergin pull request)
-- [ ] Run linter fix automatically before committing
+- [x] Run linter fix automatically before committing
