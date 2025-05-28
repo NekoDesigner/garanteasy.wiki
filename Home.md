@@ -27,7 +27,18 @@ git add . && git cz
 
 ## How to deploy ? 🚀
 
-For deploying app, merge main inside `deploy` branch.
+### Production
+
+For deploying app to production, merge `main` inside `deploy` branch.
+
+### Staging
+
+For deploying app to staging for testeurs, merge `main` inside `staging` branch
+For generate build from localhost :
+
+```shell
+./scripts/eas.sh
+```
 
 ## Todo
 
