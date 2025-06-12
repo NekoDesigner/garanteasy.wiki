@@ -1,6 +1,7 @@
 # How to Describe and Add a Component
 
 Follow these steps to create and document a new component in this project:
+> Create a branch start with `component/`.
 
 ## 1. Create a Directory
 
