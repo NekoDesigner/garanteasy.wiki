@@ -10,6 +10,11 @@ Follow these steps to create and document a new component in this project:
 ## 2. Create the Component
 
 - Implement the component logic in a dedicated file (e.g., `MyComponent.tsx`).
+- You can automatically generate the component directory with using this command in the terminal :
+```shell
+❯ node scripts/cli.mjs gc Tag
+Component Tag created successfully.
+```
 
 ### 2.1. Example: Creating a `Card` Component (React Native Expo)
 
