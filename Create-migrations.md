@@ -1,4 +1,4 @@
-# Database Migration System - Wiki Documentation
+# Database Migration System
 
 ## Overview
 
