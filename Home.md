@@ -22,7 +22,7 @@ GarantEasy is a mobile application designed to help users store and manage the w
 Create a correct formatted commit, install [commitizen](https://www.npmjs.com/package/commitizen) and run :
 
 ```shell
-git add . && git cz
+git add . && cz commit
 ```
 
 ## How to deploy ? 🚀
