@@ -10,10 +10,24 @@ Current version: **0.8.0**
 
 ## Installation & Setup
 
-The CLI is already configured in your project and can be accessed through npm scripts:
+Manual installation :
+
+```shell
+cd scripts/cli
+chmod +x cli.mjs
+npm link
+```
+
+With NPM :
+
+```shell
+npm run install:cli
+```
+
+The CLI is already configured in your project and can be accessed through `garanteasy` command:
 
 ```bash
-npm run cli <command>
+garanteasy <command>
 ```
 
 ## Available Commands
@@ -23,22 +37,22 @@ npm run cli <command>
 Generate various types of elements using a unified command structure.
 
 ```bash
-npm run cli generate <type> <name>
-npm run cli g <type> <name>  # Short alias
+garanteasy generate-<type> <name>
+garanteasy g<type> <name>  # Short alias
 ```
 
 **Supported Types:**
-- `component` - Generate a new UI component
-- `hook` - Generate a new React hook
-- `icon` - Generate a new icon component
-- `migration` - Generate a new database migration
+- `component` - Generate a new UI component (alias `c`)
+- `hook` - Generate a new React hook (alias `h`)
+- `icon` - Generate a new icon component (alias `ic`)
+- `migration` - Generate a new database migration (alias `m`)
 
 **Examples:**
 ```bash
-npm run cli generate component UserProfile
-npm run cli g hook useUserData
-npm run cli generate icon Search
-npm run cli g migration AddUserTable
+garanteasy generate-component UserProfile
+garanteasy gh useUserData
+garanteasy generate-icon Search
+garanteasy gm AddUserTable
 ```
 
 ### 2. Component Generation
@@ -46,8 +60,8 @@ npm run cli g migration AddUserTable
 Generate a complete React Native component with all necessary files.
 
 ```bash
-npm run cli generate-component <name>
-npm run cli gc <name>  # Short alias
+garanteasy generate-component <name>
+garanteasy gc <name>  # Short alias
 ```
 
 **What it creates:**
@@ -59,7 +73,7 @@ npm run cli gc <name>  # Short alias
 
 **Example:**
 ```bash
-npm run cli generate-component UserProfile
+garanteasy generate-component UserProfile
 ```
 
 This creates:
@@ -78,8 +92,8 @@ components/ui/UserProfile/
 Generate a custom React hook with testing setup.
 
 ```bash
-npm run cli generate-hook <name>
-npm run cli gh <name>  # Short alias
+garanteasy generate-hook <name>
+garanteasy gh <name>  # Short alias
 ```
 
 **What it creates:**
@@ -88,7 +102,7 @@ npm run cli gh <name>  # Short alias
 
 **Example:**
 ```bash
-npm run cli generate-hook UserData
+garanteasy generate-hook UserData
 ```
 
 This creates:
@@ -104,8 +118,8 @@ hooks/useUserData/
 Generate a new icon component for your UI library.
 
 ```bash
-npm run cli generate-icon <name>
-npm run cli gic <name>  # Short alias
+garanteasy generate-icon <name>
+garanteasy gic <name>  # Short alias
 ```
 
 **What it creates:**
@@ -113,7 +127,7 @@ npm run cli gic <name>  # Short alias
 
 **Example:**
 ```bash
-npm run cli generate-icon Search
+garanteasy generate-icon Search
 ```
 
 This creates: `components/ui/Icons/SearchIcon.tsx`
@@ -123,8 +137,8 @@ This creates: `components/ui/Icons/SearchIcon.tsx`
 Generate a new database migration file with timestamp.
 
 ```bash
-npm run cli generate-migration <name>
-npm run cli gm <name>  # Short alias
+garanteasy generate-migration <name>
+garanteasy gm <name>  # Short alias
 ```
 
 **What it creates:**
@@ -133,7 +147,7 @@ npm run cli gm <name>  # Short alias
 
 **Example:**
 ```bash
-npm run cli generate-migration AddUserTable
+garanteasy generate-migration AddUserTable
 ```
 
 This creates: `database/migrations/AddUserTableMigration-1751057246774.ts`
@@ -184,35 +198,35 @@ The CLI uses stub templates located in `scripts/stubs/` to generate consistent c
 
 ```bash
 # Generate a component for user profiles
-npm run cli gc UserProfile
+garanteasy gc UserProfile
 
 # Generate a hook for managing user data
-npm run cli gh UserProfile
+garanteasy gh UserProfile
 
 # Generate icons for the user interface
-npm run cli gic User
-npm run cli gic Edit
-npm run cli gic Delete
+garanteasy gic User
+garanteasy gic Edit
+garanteasy gic Delete
 
 # Generate a migration for user-related database changes
-npm run cli gm AddUserProfileTable
+garanteasy gm AddUserProfileTable
 ```
 
 ### Quick Development Workflow
 
 ```bash
 # Start with a component
-npm run cli g component ProductCard
+garanteasy generate-component ProductCard
 
 # Add supporting hook
-npm run cli g hook ProductData
+garanteasy generate-hook ProductData
 
 # Add any needed icons
-npm run cli g icon Product
-npm run cli g icon Cart
+garanteasy gic Product
+garanteasy gic Cart
 
 # Add database migration if needed
-npm run cli g migration AddProductsTable
+garanteasy gm AddProductsTable
 ```
 
 ## Error Handling
@@ -249,22 +263,23 @@ The CLI includes comprehensive error handling:
 **Permission Errors:**
 ```bash
 # Make sure the CLI script is executable
-chmod +x scripts/cli.mjs
+chmod +x scripts/cli/cli.mjs
 ```
 
 **Path Issues:**
 - Always run commands from the project root directory
-- Use the npm script wrapper: `npm run cli`
+- Use the npm script installer: `npm run install:cli`
+- Use the CLI name `garanteasy`
 
 **Template Errors:**
-- Ensure all stub files exist in `scripts/stubs/`
+- Ensure all stub files exist in `scripts/cli/stubs/`
 - Check that template placeholders match the CLI expectations
 
 ### Getting Help
 
 ```bash
-npm run cli --help
-npm run cli <command> --help
+garanteasy --help
+garanteasy <command> --help
 ```
 
 ## Contributing
@@ -272,7 +287,7 @@ npm run cli <command> --help
 When modifying the CLI:
 
 1. **Update version** in the CLI script when adding features
-2. **Add new templates** in the appropriate `scripts/stubs/` directory
+2. **Add new templates** in the appropriate `scripts/cli/stubs/` directory
 3. **Test thoroughly** with different naming conventions
 4. **Update this documentation** when adding new commands
 
